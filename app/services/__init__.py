@@ -1,0 +1,1 @@
+"""Core sprite-generation services."""
